@@ -171,3 +171,8 @@ Buat file baru di **Models**, beri nama **M_User.php**
 ![64](https://user-images.githubusercontent.com/62321231/86514424-d997cd00-bdc6-11ea-8645-f822f36743b5.png)
 
 ![65](https://user-images.githubusercontent.com/62321231/86514427-da306380-bdc6-11ea-82c8-7abee1951d98.png)
+
+![66](https://user-images.githubusercontent.com/62321231/86790929-cfbbd700-c01d-11ea-9518-2318b8ff56e0.png)
+
+Saat login
+![67](https://user-images.githubusercontent.com/62321231/86790938-d1859a80-c01d-11ea-92b6-c58843b5fb42.png)
